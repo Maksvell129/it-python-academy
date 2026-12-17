@@ -12,7 +12,8 @@
 
 <body>
     <header>
-        <h1>My site</h1>
+        <h1><a href="{{ url_for('users.users') }}">Главная</a></h1>
+        <a href="{{ url_for('users.create_user_get') }}">Создать пользователя</a>
     </header>
     <main> {% block content %} {% endblock %} </main>
     <footer> Footer </footer>

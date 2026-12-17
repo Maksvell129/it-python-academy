@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+
+{% block title %}
+    Создание пользователя
+{% endblock %}
+
+{% block content %}
+
+<form method="post">
+
+    <label>
+        Name:
+        <input name="name" required="required" value="{{ user.name }}">
+    </label>
+
+    <label>
+        Email:
+        <input name="email" required="required" value="{{ user.email }}">
+    </label>
+
+    <label>
+        Country code:
+        <input name="country_code" value="{{ user.country_code }}">
+    </label>
+
+    <label>
+        Clean Phone:
+        <input name="clean_phone" value="{{ user.clean_phone }}">
+    </label>
+
+    <button type="submit">
+        Изменить
+    </button>
+
+</form>
+
+{% endblock %}
+
